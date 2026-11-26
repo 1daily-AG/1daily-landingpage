@@ -35,13 +35,14 @@ input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);b
 .lang-de .en,.lang-en .de{display:none!important}
 .lang-de .btn-de,.lang-en .btn-en{background:#F4F7FB!important;color:#000000!important}
 @media (max-width:720px){.nav-link{display:none!important}}
+@media (max-width:720px){.bg>div:nth-child(-n+6){opacity:.14!important}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
 <body>
 <div id="root" class="lang-de" style="position: relative; min-height: 100vh; background: #000000; color: #F4F7FB; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.55; overflow: hidden">
 
-  <div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
+  <div class="bg" aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
     <div style="position: absolute; top: -320px; left: -320px; width: 900px; height: 760px; border-radius: 50%; background: #0E5A78; opacity: .16; filter: blur(140px); animation: driftB 22s ease-in-out infinite"></div>
     <div style="position: absolute; top: -200px; right: -160px; width: 620px; height: 620px; border-radius: 50%; background: #582EFF; opacity: .3; filter: blur(130px); animation: driftA 18s ease-in-out infinite"></div>
     <div style="position: absolute; top: 900px; left: -200px; width: 640px; height: 560px; border-radius: 50%; background: #582EFF; opacity: .35; filter: blur(130px); animation: driftB 24s ease-in-out infinite"></div>
@@ -92,30 +93,8 @@ input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);b
 
       <div aria-hidden="true" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
         <div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #A9B4C4"><span><span class="de">[ 1% besser · jeden Tag ]</span><span class="en">[ 1% better · every day ]</span></span><span>D1</span></div>
-        <div style="animation: float 7s ease-in-out infinite">
-          <svg viewBox="0 0 460 460" style="width: 100%; max-width: 480px; height: auto; display: block; margin: 0 auto; filter: drop-shadow(0 0 22px rgba(56,182,255,.45)); animation: breathe 9s ease-in-out infinite">
-            <ellipse cx="230" cy="403.5" rx="33.0" ry="12.4" pathLength="360" fill="none" stroke="#7B5CFF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 32.717" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="397.5" rx="58.7" ry="22.0" pathLength="360" fill="none" stroke="#7465FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 17.990" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="388.3" rx="83.3" ry="31.2" pathLength="360" fill="none" stroke="#6E6EFF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 12.847" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="376.0" rx="106.2" ry="39.8" pathLength="360" fill="none" stroke="#6777FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 9.990" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="360.9" rx="127.1" ry="47.6" pathLength="360" fill="none" stroke="#6080FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 8.362" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="343.2" rx="145.5" ry="54.5" pathLength="360" fill="none" stroke="#5A89FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 7.337" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="323.4" rx="161.1" ry="60.4" pathLength="360" fill="none" stroke="#5392FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 6.657" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="301.7" rx="173.6" ry="65.0" pathLength="360" fill="none" stroke="#4C9BFF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 6.197" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="278.6" rx="182.6" ry="68.4" pathLength="360" fill="none" stroke="#45A4FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 5.796" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="254.5" rx="188.2" ry="70.5" pathLength="360" fill="none" stroke="#3FADFF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 5.704" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="230.0" rx="190.0" ry="71.2" pathLength="360" fill="none" stroke="#38B6FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 5.615" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="205.5" rx="188.2" ry="70.5" pathLength="360" fill="none" stroke="#3BBDF6" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 5.704" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="181.4" rx="182.6" ry="68.4" pathLength="360" fill="none" stroke="#3DC5ED" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 5.796" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="158.3" rx="173.6" ry="65.0" pathLength="360" fill="none" stroke="#40CCE4" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 6.197" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="136.6" rx="161.1" ry="60.4" pathLength="360" fill="none" stroke="#42D3DB" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 6.657" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="116.8" rx="145.5" ry="54.5" pathLength="360" fill="none" stroke="#45DAD2" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 7.337" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="99.1" rx="127.1" ry="47.6" pathLength="360" fill="none" stroke="#48E2C9" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 8.362" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="84.0" rx="106.2" ry="39.8" pathLength="360" fill="none" stroke="#4AE9C0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 9.990" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="71.7" rx="83.3" ry="31.2" pathLength="360" fill="none" stroke="#4DF0B7" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 12.847" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="62.5" rx="58.7" ry="22.0" pathLength="360" fill="none" stroke="#4FF8AE" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 17.990" style="animation: spin 40s linear infinite"></ellipse>
-            <ellipse cx="230" cy="56.5" rx="33.0" ry="12.4" pathLength="360" fill="none" stroke="#52FFA5" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 32.717" style="animation: spin 40s linear infinite"></ellipse>
-          </svg>
+        <div id="kugel-wrap" style="position: relative; width: 100%; max-width: 480px; margin: 0 auto; aspect-ratio: 1 / 1; touch-action: pan-y; cursor: grab">
+          <canvas id="kugel" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas>
         </div>
         <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
           <div style="border: 1px solid rgba(255,255,255,.16); border-radius: 14px; background: rgba(10,14,22,.6); padding: 14px 16px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; color: #52FFA5"><span class="de">ANALYSE</span><span class="en">ANALYSIS</span></div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; font-weight: 500; margin-top: 4px; color: #F4F7FB"><span class="de">KI</span><span class="en">AI</span></div></div>
@@ -287,6 +266,70 @@ input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);b
       .finally(function(){b.disabled=false;});
   });
   document.getElementById('neu').addEventListener('click',function(){d.hidden=true;w.hidden=false;});
+})();
+</script>
+<script>
+/* 3D-Punktkugel: dreht sich selbst, folgt Maus und Finger */
+(function(){
+  var c=document.getElementById('kugel');if(!c||!c.getContext)return;
+  var ctx=c.getContext('2d'),wrap=c.parentNode,W=0,H=0,dpr=1;
+  var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var A=[82,255,165],B=[56,182,255],C=[123,92,255],pts=[];
+  function mix(a,b,t){return [Math.round(a[0]+(b[0]-a[0])*t),Math.round(a[1]+(b[1]-a[1])*t),Math.round(a[2]+(b[2]-a[2])*t)];}
+  for(var lat=-84;lat<=84;lat+=7){
+    var l=lat*Math.PI/180,n=Math.max(6,Math.round(76*Math.cos(l))),t=(84-lat)/168;
+    var col=t<.5?mix(A,B,t*2):mix(B,C,(t-.5)*2),css='rgb('+col.join(',')+')';
+    for(var i=0;i<n;i++)pts.push({l:l,o:i/n*Math.PI*2,c:css});
+  }
+  var rotY=0,rotX=.38,vy=.0035,tiltX=.38,spin=.0035,e=0,time=0,drag=false,px=0,py=0,visible=true,raf=0;
+  function size(){
+    var r=wrap.getBoundingClientRect();dpr=Math.min(window.devicePixelRatio||1,2);
+    W=Math.max(1,Math.round(r.width*dpr));H=Math.max(1,Math.round(r.height*dpr));
+    c.width=W;c.height=H;draw();
+  }
+  function draw(){
+    ctx.setTransform(1,0,0,1,0,0);ctx.globalCompositeOperation='source-over';ctx.globalAlpha=1;ctx.clearRect(0,0,W,H);
+    var cx=W/2,cy=H/2,R=Math.min(W,H)*.36,f=3.4;
+    var g=ctx.createRadialGradient(cx,cy,R*.1,cx,cy,R*1.35);
+    g.addColorStop(0,'rgba(88,46,255,.20)');g.addColorStop(.6,'rgba(56,182,255,.07)');g.addColorStop(1,'rgba(0,0,0,0)');
+    ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+    ctx.globalCompositeOperation='lighter';
+    var sy=Math.sin(rotY),cyy=Math.cos(rotY),sx=Math.sin(rotX),cxx=Math.cos(rotX),amp=.045+.1*e,base=Math.max(1,R/150);
+    for(var i=0;i<pts.length;i++){
+      var p=pts[i],r=1+amp*Math.sin(3*p.l+time*1.3)+amp*.7*Math.sin(2*p.o+p.l*2-time*.9);
+      var cl=Math.cos(p.l)*r,x=cl*Math.cos(p.o),y=-Math.sin(p.l)*r,z=cl*Math.sin(p.o);
+      var x1=x*cyy+z*sy,z1=z*cyy-x*sy,y1=y*cxx-z1*sx,z2=z1*cxx+y*sx;
+      var k=f/(f-z2),d=(z2+1.2)/2.4;
+      ctx.globalAlpha=Math.max(.12,Math.min(1,.18+.82*d));ctx.fillStyle=p.c;
+      ctx.beginPath();ctx.arc(cx+x1*R*k,cy+y1*R*k,base*k*(.55+.75*d),0,6.2832);ctx.fill();
+    }
+  }
+  function frame(){
+    raf=0;if(!visible||document.hidden)return;
+    time+=.016;
+    if(!drag){rotY+=vy;vy+=(spin-vy)*.03;rotX+=(tiltX-rotX)*.05;}
+    e*=.965;draw();
+    if(!still||drag||e>.02||Math.abs(vy-spin)>.0005)raf=requestAnimationFrame(frame);
+  }
+  function go(){if(!raf)raf=requestAnimationFrame(frame);}
+  function rel(ev){var r=wrap.getBoundingClientRect();return [(ev.clientX-r.left)/r.width*2-1,(ev.clientY-r.top)/r.height*2-1];}
+  wrap.addEventListener('pointerdown',function(ev){drag=true;px=ev.clientX;py=ev.clientY;wrap.style.cursor='grabbing';if(ev.pointerType==='mouse'&&wrap.setPointerCapture){try{wrap.setPointerCapture(ev.pointerId);}catch(x){}}go();});
+  wrap.addEventListener('pointermove',function(ev){
+    if(drag){
+      var dx=ev.clientX-px,dy=ev.clientY-py;px=ev.clientX;py=ev.clientY;
+      rotY+=dx*.008;rotX=Math.max(-1.1,Math.min(1.1,rotX+dy*.006));vy=dx*.004;e=Math.min(1,e+Math.abs(dx)*.004+.02);
+    }else if(ev.pointerType==='mouse'){
+      var m=rel(ev);tiltX=.38+m[1]*.4;spin=.0035+m[0]*.012;e=Math.min(1,e+.03);
+    }
+    go();
+  });
+  function end(){drag=false;wrap.style.cursor='grab';tiltX=.38;go();}
+  wrap.addEventListener('pointerup',end);wrap.addEventListener('pointercancel',end);
+  wrap.addEventListener('pointerleave',function(){if(!drag){tiltX=.38;spin=.0035;}});
+  if(window.ResizeObserver)new ResizeObserver(size).observe(wrap);else window.addEventListener('resize',size);
+  if(window.IntersectionObserver)new IntersectionObserver(function(en){visible=en[0].isIntersecting;if(visible)go();}).observe(wrap);
+  document.addEventListener('visibilitychange',go);
+  size();go();
 })();
 </script>
 </body>
