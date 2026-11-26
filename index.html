@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1daily AG – Eigenhandel, Beteiligungen, Plattformen</title>
+<meta name="description" content="1daily AG: Schweizer Aktiengesellschaft für Eigenhandel an den Finanzmärkten, Beteiligungen an Startups und KMU sowie eigene Plattformen.">
+<link rel="icon" href="logo.png">
+<style>
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/space-grotesk-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/space-grotesk-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
+[hidden]{display:none!important}
+body{margin:0;background:#000000}
+html{scroll-behavior:smooth}
+a{color:#F4F7FB;text-decoration:none}a:hover{color:#52FFA5}
+input,textarea{font:inherit;font-size:16px;color:#F4F7FB;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:14px 16px;outline:none;width:100%;box-sizing:border-box;min-height:52px;transition:border-color .15s,background .15s}
+input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);box-shadow:0 0 0 3px rgba(56,182,255,.25)}
+.chip{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.24);border-radius:999px;font-size:14px;font-weight:500;color:#F4F7FB;cursor:pointer;transition:background .15s,border-color .15s}
+.chip input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0;margin:0}
+.chip:has(input:checked){background:#38B6FF;border-color:#38B6FF;color:#03121C}
+.chip:has(input:focus-visible){outline:2px solid #52FFA5;outline-offset:2px}
+@keyframes spin{to{stroke-dashoffset:-360}}
+@keyframes orb{0%,100%{transform:translate(0,0);opacity:.9}50%{transform:translate(70px,-110px);opacity:.35}}
+@keyframes breathe{0%,100%{transform:rotate(-5deg) scale(1)}50%{transform:rotate(5deg) scale(1.05,.97)}}
+@keyframes driftA{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-220px,160px) scale(1.25)}}
+@keyframes driftB{0%,100%{transform:translate(0,0) scale(1.1)}50%{transform:translate(260px,-140px) scale(.85)}}
+@keyframes driftC{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(-160px,-200px) rotate(40deg)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+@keyframes draw{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.lang-de .en,.lang-en .de{display:none!important}
+.lang-de .btn-de,.lang-en .btn-en{background:#F4F7FB!important;color:#000000!important}
+@media (max-width:720px){.nav-link{display:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="root" class="lang-de" style="position: relative; min-height: 100vh; background: #000000; color: #F4F7FB; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.55; overflow: hidden">
+
+  <div aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
+    <div style="position: absolute; top: -320px; left: -320px; width: 900px; height: 760px; border-radius: 50%; background: #0E5A78; opacity: .16; filter: blur(140px); animation: driftB 22s ease-in-out infinite"></div>
+    <div style="position: absolute; top: -200px; right: -160px; width: 620px; height: 620px; border-radius: 50%; background: #582EFF; opacity: .3; filter: blur(130px); animation: driftA 18s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 900px; left: -200px; width: 640px; height: 560px; border-radius: 50%; background: #582EFF; opacity: .35; filter: blur(130px); animation: driftB 24s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 1350px; right: 4%; width: 560px; height: 440px; border-radius: 50%; background: #38B6FF; opacity: .2; filter: blur(120px); animation: driftC 26s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 1900px; left: 14%; width: 600px; height: 480px; border-radius: 50%; background: #52FFA5; opacity: .1; filter: blur(120px); animation: driftB 23s ease-in-out infinite"></div>
+    <div style="position: absolute; bottom: -220px; right: -120px; width: 640px; height: 620px; border-radius: 50%; background: #582EFF; opacity: .4; filter: blur(130px); animation: driftA 20s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 6%; left: 22%; width: 18px; height: 18px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 11s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 11%; left: 58%; width: 10px; height: 10px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 14s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 15%; left: 88%; width: 22px; height: 22px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 17s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 24%; left: 36%; width: 8px; height: 8px; border-radius: 50%; background: #52FFA5; box-shadow: 0 0 28px 10px #52FFA588; filter: blur(1.5px); animation: orb 13s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 33%; left: 8%; width: 14px; height: 14px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 16s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 41%; left: 72%; width: 12px; height: 12px; border-radius: 50%; background: #582EFF; box-shadow: 0 0 28px 10px #582EFF88; filter: blur(1.5px); animation: orb 12s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 52%; left: 46%; width: 18px; height: 18px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 19s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 63%; left: 90%; width: 10px; height: 10px; border-radius: 50%; background: #52FFA5; box-shadow: 0 0 28px 10px #52FFA588; filter: blur(1.5px); animation: orb 15s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 72%; left: 14%; width: 16px; height: 16px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 13s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 84%; left: 62%; width: 12px; height: 12px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 18s ease-in-out infinite"></div>
+    <div style="position: absolute; top: 93%; left: 30%; width: 20px; height: 20px; border-radius: 50%; background: #582EFF; box-shadow: 0 0 28px 10px #582EFF88; filter: blur(1.5px); animation: orb 16s ease-in-out infinite"></div>
+  </div>
+
+  <header style="position: relative">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 16px clamp(20px, 4vw, 32px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+      <a href="#top" aria-label="1daily AG Startseite" style="display: flex; align-items: center"><img src="logo.png" alt="1daily" style="height: 30px; width: auto; display: block"></a>
+      <nav aria-label="Hauptnavigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 14px; font-weight: 500">
+        <a class="nav-link" href="#bereiche" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid rgba(255,255,255,.35); border-radius: 999px"><span class="de">Bereiche</span><span class="en">Areas</span></a>
+        <a class="nav-link" href="#unternehmen" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid rgba(255,255,255,.35); border-radius: 999px"><span class="de">Unternehmen</span><span class="en">Company</span></a>
+        <a class="nav-link" href="#investoren" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #38B6FF; color: #03121C">Investor Relations</a>
+        <div role="group" aria-label="Sprache / Language" style="display: inline-flex; border: 1px solid rgba(255,255,255,.35); border-radius: 999px"><button type="button" class="btn-de" data-lang="de" aria-label="Deutsch" style="min-width: 48px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: #A9B4C4; font: inherit; font-family: 'JetBrains Mono', monospace; font-size: 13px; cursor: pointer">DE</button><button type="button" class="btn-en" data-lang="en" aria-label="English" style="min-width: 48px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: #A9B4C4; font: inherit; font-family: 'JetBrains Mono', monospace; font-size: 13px; cursor: pointer">EN</button></div>
+      </nav>
+    </div>
+  </header>
+
+  <section id="top" style="position: relative">
+    <div style="max-width: 1240px; margin: 0 auto; padding: clamp(36px, 7vw, 96px) clamp(20px, 4vw, 32px) clamp(44px, 8vw, 112px); display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 5vw, 64px)">
+      <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: clamp(20px, 3vw, 32px)">
+        <div style="display: inline-flex; align-self: flex-start; align-items: center; gap: 10px; padding: 8px 14px; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; background: rgba(10,14,22,.45); font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: #A9B4C4">
+          <span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #52FFA5; animation: pulse 2.4s ease-in-out infinite"></span>
+          <span class="de">Neue Schweizer Aktiengesellschaft · 2026</span><span class="en">New Swiss stock corporation · 2026</span>
+        </div>
+        <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 400; font-size: clamp(46px, 7vw, 92px); line-height: 1; letter-spacing: -0.035em"><span class="de">Jeden Tag 1% besser.<br><span style="color: #52FFA5">Mit System.</span></span><span class="en">1% better every day.<br><span style="color: #52FFA5">With a system.</span></span></h1>
+        <p style="margin: 0; max-width: 500px; font-size: 19px; color: #C3CCD9"><span class="de">Wir handeln an den Finanzmärkten, beteiligen uns an Startups und KMU und betreiben eigene Plattformen.</span><span class="en">We trade the financial markets, invest in startups and SMEs, and run our own platforms.</span></p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px">
+          <a href="#investoren" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 999px; background: #38B6FF; color: #03121C; font-weight: 600; font-size: 15px; box-shadow: 0 12px 32px -10px rgba(56,182,255,.7)"><span class="de">Kontakt für Investoren</span><span class="en">Investor contact</span>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+          <a href="#bereiche" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 999px; border: 1px solid rgba(255,255,255,.45); font-weight: 500; font-size: 15px"><span class="de">Was wir tun</span><span class="en">What we do</span></a>
+        </div>
+      </div>
+
+      <div aria-hidden="true" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+        <div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #A9B4C4"><span><span class="de">[ 1% besser · jeden Tag ]</span><span class="en">[ 1% better · every day ]</span></span><span>D1</span></div>
+        <div style="animation: float 7s ease-in-out infinite">
+          <svg viewBox="0 0 460 460" style="width: 100%; max-width: 480px; height: auto; display: block; margin: 0 auto; filter: drop-shadow(0 0 22px rgba(56,182,255,.45)); animation: breathe 9s ease-in-out infinite">
+            <ellipse cx="230" cy="403.5" rx="33.0" ry="12.4" pathLength="360" fill="none" stroke="#7B5CFF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 32.717" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="397.5" rx="58.7" ry="22.0" pathLength="360" fill="none" stroke="#7465FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 17.990" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="388.3" rx="83.3" ry="31.2" pathLength="360" fill="none" stroke="#6E6EFF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 12.847" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="376.0" rx="106.2" ry="39.8" pathLength="360" fill="none" stroke="#6777FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 9.990" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="360.9" rx="127.1" ry="47.6" pathLength="360" fill="none" stroke="#6080FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 8.362" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="343.2" rx="145.5" ry="54.5" pathLength="360" fill="none" stroke="#5A89FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 7.337" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="323.4" rx="161.1" ry="60.4" pathLength="360" fill="none" stroke="#5392FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 6.657" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="301.7" rx="173.6" ry="65.0" pathLength="360" fill="none" stroke="#4C9BFF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 6.197" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="278.6" rx="182.6" ry="68.4" pathLength="360" fill="none" stroke="#45A4FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 5.796" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="254.5" rx="188.2" ry="70.5" pathLength="360" fill="none" stroke="#3FADFF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 5.704" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="230.0" rx="190.0" ry="71.2" pathLength="360" fill="none" stroke="#38B6FF" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 5.615" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="205.5" rx="188.2" ry="70.5" pathLength="360" fill="none" stroke="#3BBDF6" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 5.704" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="181.4" rx="182.6" ry="68.4" pathLength="360" fill="none" stroke="#3DC5ED" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 5.796" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="158.3" rx="173.6" ry="65.0" pathLength="360" fill="none" stroke="#40CCE4" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 6.197" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="136.6" rx="161.1" ry="60.4" pathLength="360" fill="none" stroke="#42D3DB" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 6.657" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="116.8" rx="145.5" ry="54.5" pathLength="360" fill="none" stroke="#45DAD2" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 7.337" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="99.1" rx="127.1" ry="47.6" pathLength="360" fill="none" stroke="#48E2C9" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 8.362" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="84.0" rx="106.2" ry="39.8" pathLength="360" fill="none" stroke="#4AE9C0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 9.990" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="71.7" rx="83.3" ry="31.2" pathLength="360" fill="none" stroke="#4DF0B7" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 12.847" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="62.5" rx="58.7" ry="22.0" pathLength="360" fill="none" stroke="#4FF8AE" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 17.990" style="animation: spin 40s linear infinite"></ellipse>
+            <ellipse cx="230" cy="56.5" rx="33.0" ry="12.4" pathLength="360" fill="none" stroke="#52FFA5" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 32.717" style="animation: spin 40s linear infinite"></ellipse>
+          </svg>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+          <div style="border: 1px solid rgba(255,255,255,.16); border-radius: 14px; background: rgba(10,14,22,.6); padding: 14px 16px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; color: #52FFA5"><span class="de">ANALYSE</span><span class="en">ANALYSIS</span></div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; font-weight: 500; margin-top: 4px; color: #F4F7FB"><span class="de">KI</span><span class="en">AI</span></div></div>
+          <div style="border: 1px solid rgba(255,255,255,.16); border-radius: 14px; background: rgba(10,14,22,.6); padding: 14px 16px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; color: #38B6FF"><span class="de">ENTSCHEID</span><span class="en">DECISION</span></div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; font-weight: 500; margin-top: 4px; color: #F4F7FB"><span class="de">Mensch</span><span class="en">Human</span></div></div>
+          <div style="border: 1px solid rgba(255,255,255,.16); border-radius: 14px; background: rgba(10,14,22,.6); padding: 14px 16px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; color: #A99BFF"><span class="de">SCHUTZ</span><span class="en">PROTECTION</span></div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; font-weight: 500; margin-top: 4px; color: #F4F7FB">System</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bereiche" style="position: relative">
+    <div style="max-width: 1240px; margin: 0 auto; padding: clamp(44px, 7vw, 96px) clamp(20px, 4vw, 32px); display: flex; flex-direction: column; gap: clamp(20px, 3vw, 40px)">
+      <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #A9B4C4"><span class="de">Drei Bereiche</span><span class="en">Three areas</span></div>
+      <div style="display: flex; flex-wrap: wrap; gap: clamp(12px, 2vw, 20px)">
+        <div style="flex: 1 1 300px; min-width: 0; border: 1px solid rgba(255,255,255,.2); border-radius: 22px; background: rgba(10,14,22,.5); backdrop-filter: blur(14px); padding: clamp(22px, 3vw, 36px) clamp(22px, 3vw, 32px) clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: clamp(20px, 4vw, 56px)">
+          <div style="display: flex; justify-content: space-between; align-items: center">
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52FFA5">01</span>
+            <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F4F7FB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 30px; letter-spacing: -0.02em"><span class="de">Eigenhandel</span><span class="en">Proprietary trading</span></h2>
+            <p style="margin: 0; color: #A9B4C4"><span class="de">Handel an den Finanzmärkten – ausschliesslich mit eigenem Kapital.</span><span class="en">Trading the financial markets – exclusively with our own capital.</span></p>
+          </div>
+        </div>
+        <div style="flex: 1 1 300px; min-width: 0; border: 1px solid rgba(255,255,255,.2); border-radius: 22px; background: rgba(10,14,22,.5); backdrop-filter: blur(14px); padding: clamp(22px, 3vw, 36px) clamp(22px, 3vw, 32px) clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: clamp(20px, 4vw, 56px)">
+          <div style="display: flex; justify-content: space-between; align-items: center">
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52FFA5">02</span>
+            <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F4F7FB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 3v9l6.5 6.2"></path></svg>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 30px; letter-spacing: -0.02em"><span class="de">Beteiligungen</span><span class="en">Investments</span></h2>
+            <p style="margin: 0; color: #A9B4C4"><span class="de">Kapital und Erfahrung für Startups und KMU.</span><span class="en">Capital and experience for startups and SMEs.</span></p>
+          </div>
+        </div>
+        <div style="flex: 1 1 300px; min-width: 0; border: 1px solid rgba(255,255,255,.2); border-radius: 22px; background: rgba(10,14,22,.5); backdrop-filter: blur(14px); padding: clamp(22px, 3vw, 36px) clamp(22px, 3vw, 32px) clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: clamp(20px, 4vw, 56px)">
+          <div style="display: flex; justify-content: space-between; align-items: center">
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #52FFA5">03</span>
+            <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F4F7FB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 30px; letter-spacing: -0.02em"><span class="de">Plattformen</span><span class="en">Platforms</span></h2>
+            <p style="margin: 0; color: #A9B4C4"><span class="de">Eigene digitale Produkte – entwickelt und verantwortet.</span><span class="en">Our own digital products – built and run by us.</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="unternehmen" style="position: relative">
+    <div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 32px)">
+      <div style="border-radius: 22px; border: 1px solid rgba(255,255,255,.16); background: rgba(10,14,22,.6); backdrop-filter: blur(14px); padding: clamp(22px, 4vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: clamp(18px, 3vw, 32px)">
+        <div><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #38B6FF"><span class="de">Rechtsform</span><span class="en">Legal form</span></div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 500; margin-top: 8px"><span class="de">Aktiengesellschaft</span><span class="en">Stock corporation (AG)</span></div></div>
+        <div><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #38B6FF"><span class="de">Handelsregister</span><span class="en">Commercial register</span></div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 500; margin-top: 8px"><span class="de">Kanton Bern, 14.07.2026</span><span class="en">Canton of Bern, 14 July 2026</span></div></div>
+        <div><div style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #38B6FF">UID</div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 500; margin-top: 8px">CHE-344.641.720</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="investoren" style="position: relative">
+    <div style="max-width: 1240px; margin: 0 auto; padding: clamp(48px, 8vw, 112px) clamp(20px, 4vw, 32px); display: flex; flex-wrap: wrap; gap: clamp(24px, 5vw, 64px)">
+      <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+        <div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #52FFA5">Investor Relations</div>
+        <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: clamp(36px, 4.5vw, 56px); line-height: 1.05; letter-spacing: -0.03em"><span class="de">Lernen wir<br>uns kennen.</span><span class="en">Let's get to<br>know each other.</span></h2>
+        <p style="margin: 0; max-width: 380px; color: #A9B4C4"><span class="de">Wir melden uns persönlich und vertraulich innert zwei Arbeitstagen.</span><span class="en">We will reply personally and in confidence within two working days.</span></p>
+        <div style="display: flex; align-items: center; gap: 10px; margin-top: 4px; font-size: 14px; color: #A9B4C4">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A9B4C4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>
+          <span class="de">Ihre Angaben bleiben vertraulich.</span><span class="en">Your details remain confidential.</span>
+        </div>
+      </div>
+
+      <div style="flex: 1.4 1 520px; min-width: 0; border: 1px solid rgba(255,255,255,.2); border-radius: 22px; background: rgba(10,14,22,.55); backdrop-filter: blur(14px); padding: clamp(18px, 4vw, 40px)">
+        <div id="danke" hidden>
+          <div role="status" style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px; padding: 20px 0">
+            <div style="width: 48px; height: 48px; border-radius: 50%; background: rgba(56,182,255,.3); display: flex; align-items: center; justify-content: center">
+              <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#52FFA5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"></path></svg>
+            </div>
+            <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 28px"><span class="de">Vielen Dank.</span><span class="en">Thank you.</span></h3>
+            <p style="margin: 0; color: #A9B4C4"><span class="de">Ihre Anfrage ist eingegangen. Wir melden uns in Kürze.</span><span class="en">We have received your enquiry and will be in touch shortly.</span></p>
+            <button type="button" id="neu" style="margin-top: 8px; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(255,255,255,.45); background: transparent; color: #F4F7FB; font: inherit; font-size: 14px; cursor: pointer"><span class="de">Neue Anfrage</span><span class="en">New enquiry</span></button>
+          </div>
+        </div>
+        <div id="formular">
+          <form id="ir-form" action="https://formspree.io/f/mzedgreq" method="POST" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+            <input type="hidden" name="_subject" value="Neue Anfrage über die Landingpage (Investor Relations)">
+            <input type="hidden" name="_language" id="f-lang" value="de">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; min-height: 0; padding: 0; border: 0">
+            <label style="display: flex; flex-direction: column; gap: 7px; font-size: 13px; font-weight: 500; color: #C3CCD9"><span class="de">Vorname und Name *</span><span class="en">First and last name *</span><input name="name" required autocomplete="name"></label>
+            <label style="display: flex; flex-direction: column; gap: 7px; font-size: 13px; font-weight: 500; color: #C3CCD9"><span class="de">Firma / Family Office</span><span class="en">Company / family office</span><input name="company" autocomplete="organization"></label>
+            <label style="display: flex; flex-direction: column; gap: 7px; font-size: 13px; font-weight: 500; color: #C3CCD9"><span class="de">E-Mail *</span><span class="en">Email *</span><input type="email" name="email" required autocomplete="email"></label>
+            <label style="display: flex; flex-direction: column; gap: 7px; font-size: 13px; font-weight: 500; color: #C3CCD9"><span class="de">Telefon</span><span class="en">Phone</span><input type="tel" name="phone" autocomplete="tel"></label>
+            <fieldset style="grid-column: 1 / -1; min-width: 0; margin: 0; padding: 0; border: 0">
+              <legend style="padding: 0; margin-bottom: 8px; font-size: 13px; font-weight: 500; color: #C3CCD9"><span class="de">Interesse</span><span class="en">Interest</span></legend>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <label class="chip"><input type="radio" name="interest" value="beteiligung-1daily"><span class="de">Beteiligung an 1daily</span><span class="en">Investing in 1daily</span></label>
+                <label class="chip"><input type="radio" name="interest" value="kapital"><span class="de">Kapital für mein Unternehmen</span><span class="en">Capital for my company</span></label>
+                <label class="chip"><input type="radio" name="interest" value="kooperation"><span class="de">Kooperation</span><span class="en">Cooperation</span></label>
+                <label class="chip"><input type="radio" name="interest" value="allgemein"><span class="de">Allgemeine Anfrage</span><span class="en">General enquiry</span></label>
+              </div>
+            </fieldset>
+            <label style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 7px; font-size: 13px; font-weight: 500; color: #C3CCD9"><span class="de">Nachricht</span><span class="en">Message</span><textarea name="message" rows="3" style="resize: vertical"></textarea></label>
+            <label style="grid-column: 1 / -1; display: flex; align-items: flex-start; gap: 12px; font-size: 14px; line-height: 1.45; color: #C3CCD9; cursor: pointer">
+              <input type="checkbox" name="privacy_ack" value="ja / yes" required style="width: 22px; height: 22px; min-height: 22px; margin: 0; padding: 0; accent-color: #38B6FF; flex: none">
+              <span><span class="de">Ich bin einverstanden, dass die 1daily AG meine Angaben zur Kontaktaufnahme bearbeitet. *</span><span class="en">I agree that 1daily AG may process my details in order to contact me. *</span></span>
+            </label>
+            <div style="grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+              <button type="submit" style="flex: 1 1 220px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 28px; border: 0; border-radius: 999px; background: #38B6FF; color: #03121C; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer; box-shadow: 0 12px 32px -10px rgba(56,182,255,.7)"><span class="de">Anfrage senden</span><span class="en">Send enquiry</span>
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+              </button>
+              <span style="flex: 1 1 200px; font-size: 12px; color: #A9B4C4"><span class="de">Kein öffentliches Angebot von Effekten.</span><span class="en">Not a public offering of securities.</span></span>
+            </div>
+          </form>
+          <p id="fehler" role="alert" hidden style="margin: 16px 0 0; font-size: 14px; color: #FFB4A8"><span class="de">Senden fehlgeschlagen. Bitte später erneut versuchen.</span><span class="en">Sending failed. Please try again later.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="position: relative; border-top: 1px solid rgba(255,255,255,.18); background: rgba(10,14,22,.55)">
+    <div style="max-width: 1240px; margin: 0 auto; padding: clamp(36px, 6vw, 64px) clamp(20px, 4vw, 32px) 32px; display: flex; flex-direction: column; gap: clamp(28px, 4vw, 48px)">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px">
+        <div style="display: flex; flex-direction: column; gap: 16px">
+          <img src="logo.png" alt="1daily AG" style="height: 26px; width: auto; align-self: flex-start">
+          <div style="font-size: 14px; color: #A9B4C4">1daily AG · Hardeggweg 2 · 3612 Steffisburg · <span class="de">Schweiz</span><span class="en">Switzerland</span></div>
+        </div>
+        <nav aria-label="Fusszeile" style="display: flex; flex-wrap: wrap; gap: 48px; font-size: 14px">
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #93A0B2"><span class="de">Unternehmen</span><span class="en">Company</span></span>
+            <a href="#bereiche"><span class="de">Bereiche</span><span class="en">Areas</span></a>
+            <a href="#unternehmen"><span class="de">Firmendaten</span><span class="en">Company details</span></a>
+            <a href="#investoren" style="color: #52FFA5">Investor Relations</a>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <span style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #93A0B2"><span class="de">Rechtliches</span><span class="en">Legal</span></span>
+            <a href="rechtliches.html#impressum"><span class="de">Impressum</span><span class="en">Legal notice</span></a>
+            <a href="rechtliches.html#datenschutz"><span class="de">Datenschutz</span><span class="en">Privacy</span></a>
+          </div>
+        </nav>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.18); font-size: 12px; color: #93A0B2">
+        <span>© 2026 1daily AG. <span class="de">Alle Rechte vorbehalten.</span><span class="en">All rights reserved.</span></span>
+        <span><span class="de">Keine Anlageberatung. Die 1daily AG erbringt keine bewilligungspflichtigen Finanzdienstleistungen.</span><span class="en">No investment advice. 1daily AG does not provide financial services that require a licence.</span></span>
+      </div>
+    </div>
+  </footer>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('root');
+  function setLang(l,save){
+    root.className=l==='en'?'lang-en':'lang-de';
+    document.documentElement.lang=l;
+    var fl=document.getElementById('f-lang');if(fl)fl.value=l;
+    if(save){try{localStorage.setItem('lang',l);}catch(e){}}
+  }
+  var l=null;try{l=localStorage.getItem('lang');}catch(e){}
+  if(l!=='de'&&l!=='en'){l=(navigator.language||'de').toLowerCase().indexOf('de')===0?'de':'en';}
+  setLang(l,false);
+  document.querySelectorAll('[data-lang]').forEach(function(b){
+    b.addEventListener('click',function(){setLang(b.getAttribute('data-lang'),true);});
+  });
+  var f=document.getElementById('ir-form');if(!f)return;
+  var d=document.getElementById('danke'),w=document.getElementById('formular'),x=document.getElementById('fehler');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var b=f.querySelector('button[type=submit]');b.disabled=true;x.hidden=true;
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){if(!r.ok)throw 0;f.reset();w.hidden=true;d.hidden=false;})
+      .catch(function(){x.hidden=false;})
+      .finally(function(){b.disabled=false;});
+  });
+  document.getElementById('neu').addEventListener('click',function(){d.hidden=true;w.hidden=false;});
+})();
+</script>
+</body>
+</html>

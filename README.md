@@ -1,0 +1,25 @@
+# 1daily AG – Landingpage
+
+Statische Landingpage (Deutsch/Englisch) für 1daily.ai. Kein Build-Schritt, kein Framework.
+
+| Datei | Inhalt |
+|---|---|
+| `index.html` | Landingpage mit Investoren-Formular |
+| `rechtliches.html` | Impressum und Datenschutzerklärung |
+| `logo.png` | Logo (weiss, Punkt in Minze) |
+| `fonts/` | Schriften, lokal eingebunden (keine Verbindung zu Google Fonts) |
+| `Dockerfile` | Optional: liefert die Dateien über nginx auf Port 80 aus |
+
+## Formular
+
+Das Formular sendet an Formspree (Formular-ID `mzedgreq`, dasselbe Investoren-Formular wie auf der bisherigen Website).
+In Formspree muss unter *Settings* die Domain eingetragen sein, unter der die Seite läuft.
+
+## Veröffentlichen
+
+Die Dateien im Hauptordner sind die fertige Website. Entweder direkt als statische Dateien ausliefern
+oder mit `docker build -t 1daily-website .` ein Image bauen.
+
+## Vor dem Aufschalten prüfen
+
+- `rechtliches.html`, Abschnitt «Besuch der Website (Hosting)»: nennt GitHub Pages als Hoster. Anpassen, falls die Seite woanders läuft.
