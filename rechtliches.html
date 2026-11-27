@@ -31,29 +31,16 @@ input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);b
 .chip:has(input:focus-visible){outline:2px solid #52FFA5;outline-offset:2px}
 @keyframes spin{to{stroke-dashoffset:-360}}
 @keyframes breathe{0%,100%{transform:rotate(-5deg) scale(1)}50%{transform:rotate(5deg) scale(1.05,.97)}}
-@keyframes driftA{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-220px,160px) scale(1.25)}}
-@keyframes driftB{0%,100%{transform:translate(0,0) scale(1.1)}50%{transform:translate(260px,-140px) scale(.85)}}
-@keyframes driftC{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(-160px,-200px) rotate(40deg)}}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
 @keyframes draw{from{stroke-dashoffset:1400}to{stroke-dashoffset:0}}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 .lang-de .en,.lang-en .de{display:none!important}
 .lang-de .btn-de,.lang-en .btn-en{background:#F4F7FB!important;color:#000000!important}
-@media (max-width:720px){.bg>div:nth-child(-n+6){opacity:.08!important}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
 <body>
 <div id="root" class="lang-de" style="position: relative; min-height: 100vh; background: #000000; color: #F4F7FB; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.55; overflow: hidden">
-
-  <div class="bg" aria-hidden="true" style="position: absolute; inset: 0; overflow: hidden; pointer-events: none">
-    <div style="position: absolute; top: -320px; left: -320px; width: 900px; height: 760px; border-radius: 50%; background: #0E5A78; opacity: .16; filter: blur(140px); animation: driftB 22s ease-in-out infinite"></div>
-    <div style="position: absolute; top: -200px; right: -160px; width: 620px; height: 620px; border-radius: 50%; background: #582EFF; opacity: .3; filter: blur(130px); animation: driftA 18s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 900px; left: -200px; width: 640px; height: 560px; border-radius: 50%; background: #582EFF; opacity: .35; filter: blur(130px); animation: driftB 24s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 1350px; right: 4%; width: 560px; height: 440px; border-radius: 50%; background: #38B6FF; opacity: .2; filter: blur(120px); animation: driftC 26s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 1900px; left: 14%; width: 600px; height: 480px; border-radius: 50%; background: #52FFA5; opacity: .1; filter: blur(120px); animation: driftB 23s ease-in-out infinite"></div>
-    <div style="position: absolute; bottom: -220px; right: -120px; width: 640px; height: 620px; border-radius: 50%; background: #582EFF; opacity: .4; filter: blur(130px); animation: driftA 20s ease-in-out infinite"></div>
-  </div>
 
   <header style="position: relative">
     <div style="max-width: 1240px; margin: 0 auto; padding: 16px clamp(20px, 4vw, 32px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
