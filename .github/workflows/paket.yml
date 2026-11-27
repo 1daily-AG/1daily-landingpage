@@ -1,0 +1,30 @@
+# Baut die Landingpage als Docker-Paket und stellt es für die Testumgebung bereit.
+# Zweig "new" -> ghcr.io/1daily-ag/1daily-website:new (new.1daily.ai)
+# Die Live-Seite (Etikett :latest) wird von dieser Anleitung nicht verändert.
+name: Paket für Testumgebung
+
+on:
+  push:
+    branches: [new]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  paket:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64
+          push: true
+          tags: ghcr.io/1daily-ag/1daily-website:new
