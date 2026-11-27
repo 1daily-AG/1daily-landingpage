@@ -7,7 +7,7 @@ Statische Landingpage (Deutsch/Englisch) für 1daily.ai. Kein Build-Schritt, kei
 | `index.html` | Landingpage mit Investoren-Formular |
 | `rechtliches.html` | Impressum und Datenschutzerklärung |
 | `logo.png` | Logo (weiss, Punkt in Minze) |
-| `berge.jpg` | Hintergrundbild: Eiger, Mönch und Jungfrau, schwarzweiss, von Ivan Schmid nachbearbeitet (mit Gemini). Von Ivan Schmid bereitgestellt, Nutzungsrecht von ihm bestätigt (28.11.2026) |
+| `berge.jpg` | Hintergrundbild: Eiger, Mönch und Jungfrau, Originalfoto in Schwarzweiss umgewandelt und zugeschnitten (Fassung «v2», von Ivan Schmid als final gewählt). Von Ivan Schmid bereitgestellt, Nutzungsrecht von ihm bestätigt (28.11.2026) |
 | `fonts/` | Schriften, lokal eingebunden (keine Verbindung zu Google Fonts) |
 | `Dockerfile` | Optional: liefert die Dateien über nginx auf Port 4321 aus (wie die bisherige App auf dem Server) |
 
