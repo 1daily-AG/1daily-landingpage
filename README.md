@@ -24,3 +24,8 @@ oder mit `docker build -t 1daily-website .` ein Image bauen.
 ## Vor dem Aufschalten prüfen
 
 - `rechtliches.html`, Abschnitt «Besuch der Website (Hosting)»: nennt GitHub Pages als Hoster. Anpassen, falls die Seite woanders läuft.
+
+## Adressen
+
+- `1daily.ai` zeigt die Landingpage (Zweig `main`, Etikett `:latest`).
+- `new.1daily.ai` leitet auf `1daily.ai` um (Regel in `nginx.conf`). Soll die Adresse wieder als Testumgebung dienen, diesen `server`-Block entfernen.
