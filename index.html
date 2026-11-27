@@ -23,9 +23,6 @@ input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);b
 .chip input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;padding:0;margin:0}
 .chip:has(input:checked){background:#38B6FF;border-color:#38B6FF;color:#03121C}
 .chip:has(input:focus-visible){outline:2px solid #52FFA5;outline-offset:2px}
-@keyframes spin{to{stroke-dashoffset:-360}}
-@keyframes orb{0%,100%{transform:translate(0,0);opacity:.9}50%{transform:translate(70px,-110px);opacity:.35}}
-@keyframes breathe{0%,100%{transform:rotate(-5deg) scale(1)}50%{transform:rotate(5deg) scale(1.05,.97)}}
 @keyframes driftA{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-220px,160px) scale(1.25)}}
 @keyframes driftB{0%,100%{transform:translate(0,0) scale(1.1)}50%{transform:translate(260px,-140px) scale(.85)}}
 @keyframes driftC{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(-160px,-200px) rotate(40deg)}}
@@ -34,7 +31,6 @@ input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);b
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 .lang-de .en,.lang-en .de{display:none!important}
 .lang-de .btn-de,.lang-en .btn-en{background:#F4F7FB!important;color:#000000!important}
-@media (max-width:720px){.nav-link{display:none!important}}
 @media (max-width:720px){.bg>div:nth-child(-n+6){opacity:.14!important}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
@@ -49,26 +45,12 @@ input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);b
     <div style="position: absolute; top: 1350px; right: 4%; width: 560px; height: 440px; border-radius: 50%; background: #38B6FF; opacity: .2; filter: blur(120px); animation: driftC 26s ease-in-out infinite"></div>
     <div style="position: absolute; top: 1900px; left: 14%; width: 600px; height: 480px; border-radius: 50%; background: #52FFA5; opacity: .1; filter: blur(120px); animation: driftB 23s ease-in-out infinite"></div>
     <div style="position: absolute; bottom: -220px; right: -120px; width: 640px; height: 620px; border-radius: 50%; background: #582EFF; opacity: .4; filter: blur(130px); animation: driftA 20s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 6%; left: 22%; width: 18px; height: 18px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 11s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 11%; left: 58%; width: 10px; height: 10px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 14s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 15%; left: 88%; width: 22px; height: 22px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 17s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 24%; left: 36%; width: 8px; height: 8px; border-radius: 50%; background: #52FFA5; box-shadow: 0 0 28px 10px #52FFA588; filter: blur(1.5px); animation: orb 13s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 33%; left: 8%; width: 14px; height: 14px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 16s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 41%; left: 72%; width: 12px; height: 12px; border-radius: 50%; background: #582EFF; box-shadow: 0 0 28px 10px #582EFF88; filter: blur(1.5px); animation: orb 12s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 52%; left: 46%; width: 18px; height: 18px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 19s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 63%; left: 90%; width: 10px; height: 10px; border-radius: 50%; background: #52FFA5; box-shadow: 0 0 28px 10px #52FFA588; filter: blur(1.5px); animation: orb 15s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 72%; left: 14%; width: 16px; height: 16px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 13s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 84%; left: 62%; width: 12px; height: 12px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 18s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 93%; left: 30%; width: 20px; height: 20px; border-radius: 50%; background: #582EFF; box-shadow: 0 0 28px 10px #582EFF88; filter: blur(1.5px); animation: orb 16s ease-in-out infinite"></div>
   </div>
 
   <header style="position: relative">
     <div style="max-width: 1240px; margin: 0 auto; padding: 16px clamp(20px, 4vw, 32px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
       <a href="#top" aria-label="1daily AG Startseite" style="display: flex; align-items: center"><img src="logo.png" alt="1daily" style="height: 30px; width: auto; display: block"></a>
       <nav aria-label="Hauptnavigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 14px; font-weight: 500">
-        <a class="nav-link" href="#bereiche" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid rgba(255,255,255,.35); border-radius: 999px"><span class="de">Bereiche</span><span class="en">Areas</span></a>
-        <a class="nav-link" href="#unternehmen" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid rgba(255,255,255,.35); border-radius: 999px"><span class="de">Unternehmen</span><span class="en">Company</span></a>
-        <a class="nav-link" href="#investoren" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #38B6FF; color: #03121C">Investor Relations</a>
         <div role="group" aria-label="Sprache / Language" style="display: inline-flex; border: 1px solid rgba(255,255,255,.35); border-radius: 999px"><button type="button" class="btn-de" data-lang="de" aria-label="Deutsch" style="min-width: 48px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: #A9B4C4; font: inherit; font-family: 'JetBrains Mono', monospace; font-size: 13px; cursor: pointer">DE</button><button type="button" class="btn-en" data-lang="en" aria-label="English" style="min-width: 48px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: #A9B4C4; font: inherit; font-family: 'JetBrains Mono', monospace; font-size: 13px; cursor: pointer">EN</button></div>
       </nav>
     </div>
@@ -91,17 +73,11 @@ input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);b
         </div>
       </div>
 
-      <div aria-hidden="true" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-        <div style="display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #A9B4C4"><span><span class="de">[ 1% besser · jeden Tag ]</span><span class="en">[ 1% better · every day ]</span></span><span>D1</span></div>
-        <div id="kugel-wrap" style="position: relative; width: 100%; max-width: 480px; margin: 0 auto; aspect-ratio: 1 / 1; touch-action: pan-y; cursor: grab">
-          <canvas id="kugel" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block"></canvas>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+      <div style="flex: 1 1 100%; min-width: 0; max-width: 760px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
           <div style="border: 1px solid rgba(255,255,255,.16); border-radius: 14px; background: rgba(10,14,22,.6); padding: 14px 16px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; color: #52FFA5"><span class="de">ANALYSE</span><span class="en">ANALYSIS</span></div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; font-weight: 500; margin-top: 4px; color: #F4F7FB"><span class="de">KI</span><span class="en">AI</span></div></div>
           <div style="border: 1px solid rgba(255,255,255,.16); border-radius: 14px; background: rgba(10,14,22,.6); padding: 14px 16px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; color: #38B6FF"><span class="de">ENTSCHEID</span><span class="en">DECISION</span></div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; font-weight: 500; margin-top: 4px; color: #F4F7FB"><span class="de">Mensch</span><span class="en">Human</span></div></div>
           <div style="border: 1px solid rgba(255,255,255,.16); border-radius: 14px; background: rgba(10,14,22,.6); padding: 14px 16px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: .1em; color: #A99BFF"><span class="de">SCHUTZ</span><span class="en">PROTECTION</span></div><div style="font-family: 'Space Grotesk', sans-serif; font-size: 17px; font-weight: 500; margin-top: 4px; color: #F4F7FB">System</div></div>
         </div>
-      </div>
     </div>
   </section>
 
@@ -266,70 +242,6 @@ input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);b
       .finally(function(){b.disabled=false;});
   });
   document.getElementById('neu').addEventListener('click',function(){d.hidden=true;w.hidden=false;});
-})();
-</script>
-<script>
-/* 3D-Punktkugel: dreht sich selbst, folgt Maus und Finger */
-(function(){
-  var c=document.getElementById('kugel');if(!c||!c.getContext)return;
-  var ctx=c.getContext('2d'),wrap=c.parentNode,W=0,H=0,dpr=1;
-  var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var A=[82,255,165],B=[56,182,255],C=[123,92,255],pts=[];
-  function mix(a,b,t){return [Math.round(a[0]+(b[0]-a[0])*t),Math.round(a[1]+(b[1]-a[1])*t),Math.round(a[2]+(b[2]-a[2])*t)];}
-  for(var lat=-84;lat<=84;lat+=7){
-    var l=lat*Math.PI/180,n=Math.max(6,Math.round(76*Math.cos(l))),t=(84-lat)/168;
-    var col=t<.5?mix(A,B,t*2):mix(B,C,(t-.5)*2),css='rgb('+col.join(',')+')';
-    for(var i=0;i<n;i++)pts.push({l:l,o:i/n*Math.PI*2,c:css});
-  }
-  var rotY=0,rotX=.38,vy=.0035,tiltX=.38,spin=.0035,e=0,time=0,drag=false,px=0,py=0,visible=true,raf=0;
-  function size(){
-    var r=wrap.getBoundingClientRect();dpr=Math.min(window.devicePixelRatio||1,2);
-    W=Math.max(1,Math.round(r.width*dpr));H=Math.max(1,Math.round(r.height*dpr));
-    c.width=W;c.height=H;draw();
-  }
-  function draw(){
-    ctx.setTransform(1,0,0,1,0,0);ctx.globalCompositeOperation='source-over';ctx.globalAlpha=1;ctx.clearRect(0,0,W,H);
-    var cx=W/2,cy=H/2,R=Math.min(W,H)*.36,f=3.4;
-    var g=ctx.createRadialGradient(cx,cy,R*.1,cx,cy,R*1.35);
-    g.addColorStop(0,'rgba(88,46,255,.20)');g.addColorStop(.6,'rgba(56,182,255,.07)');g.addColorStop(1,'rgba(0,0,0,0)');
-    ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
-    ctx.globalCompositeOperation='lighter';
-    var sy=Math.sin(rotY),cyy=Math.cos(rotY),sx=Math.sin(rotX),cxx=Math.cos(rotX),amp=.045+.1*e,base=Math.max(1,R/150);
-    for(var i=0;i<pts.length;i++){
-      var p=pts[i],r=1+amp*Math.sin(3*p.l+time*1.3)+amp*.7*Math.sin(2*p.o+p.l*2-time*.9);
-      var cl=Math.cos(p.l)*r,x=cl*Math.cos(p.o),y=-Math.sin(p.l)*r,z=cl*Math.sin(p.o);
-      var x1=x*cyy+z*sy,z1=z*cyy-x*sy,y1=y*cxx-z1*sx,z2=z1*cxx+y*sx;
-      var k=f/(f-z2),d=(z2+1.2)/2.4;
-      ctx.globalAlpha=Math.max(.12,Math.min(1,.18+.82*d));ctx.fillStyle=p.c;
-      ctx.beginPath();ctx.arc(cx+x1*R*k,cy+y1*R*k,base*k*(.55+.75*d),0,6.2832);ctx.fill();
-    }
-  }
-  function frame(){
-    raf=0;if(!visible||document.hidden)return;
-    time+=.016;
-    if(!drag){rotY+=vy;vy+=(spin-vy)*.03;rotX+=(tiltX-rotX)*.05;}
-    e*=.965;draw();
-    if(!still||drag||e>.02||Math.abs(vy-spin)>.0005)raf=requestAnimationFrame(frame);
-  }
-  function go(){if(!raf)raf=requestAnimationFrame(frame);}
-  function rel(ev){var r=wrap.getBoundingClientRect();return [(ev.clientX-r.left)/r.width*2-1,(ev.clientY-r.top)/r.height*2-1];}
-  wrap.addEventListener('pointerdown',function(ev){drag=true;px=ev.clientX;py=ev.clientY;wrap.style.cursor='grabbing';if(ev.pointerType==='mouse'&&wrap.setPointerCapture){try{wrap.setPointerCapture(ev.pointerId);}catch(x){}}go();});
-  wrap.addEventListener('pointermove',function(ev){
-    if(drag){
-      var dx=ev.clientX-px,dy=ev.clientY-py;px=ev.clientX;py=ev.clientY;
-      rotY+=dx*.008;rotX=Math.max(-1.1,Math.min(1.1,rotX+dy*.006));vy=dx*.004;e=Math.min(1,e+Math.abs(dx)*.004+.02);
-    }else if(ev.pointerType==='mouse'){
-      var m=rel(ev);tiltX=.38+m[1]*.4;spin=.0035+m[0]*.012;e=Math.min(1,e+.03);
-    }
-    go();
-  });
-  function end(){drag=false;wrap.style.cursor='grab';tiltX=.38;go();}
-  wrap.addEventListener('pointerup',end);wrap.addEventListener('pointercancel',end);
-  wrap.addEventListener('pointerleave',function(){if(!drag){tiltX=.38;spin=.0035;}});
-  if(window.ResizeObserver)new ResizeObserver(size).observe(wrap);else window.addEventListener('resize',size);
-  if(window.IntersectionObserver)new IntersectionObserver(function(en){visible=en[0].isIntersecting;if(visible)go();}).observe(wrap);
-  document.addEventListener('visibilitychange',go);
-  size();go();
 })();
 </script>
 </body>

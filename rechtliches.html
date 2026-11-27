@@ -30,7 +30,6 @@ input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);b
 .chip:has(input:checked){background:#38B6FF;border-color:#38B6FF;color:#03121C}
 .chip:has(input:focus-visible){outline:2px solid #52FFA5;outline-offset:2px}
 @keyframes spin{to{stroke-dashoffset:-360}}
-@keyframes orb{0%,100%{transform:translate(0,0);opacity:.9}50%{transform:translate(70px,-110px);opacity:.35}}
 @keyframes breathe{0%,100%{transform:rotate(-5deg) scale(1)}50%{transform:rotate(5deg) scale(1.05,.97)}}
 @keyframes driftA{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-220px,160px) scale(1.25)}}
 @keyframes driftB{0%,100%{transform:translate(0,0) scale(1.1)}50%{transform:translate(260px,-140px) scale(.85)}}
@@ -40,7 +39,6 @@ input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);b
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 .lang-de .en,.lang-en .de{display:none!important}
 .lang-de .btn-de,.lang-en .btn-en{background:#F4F7FB!important;color:#000000!important}
-@media (max-width:720px){.nav-link{display:none!important}}
 @media (max-width:720px){.bg>div:nth-child(-n+6){opacity:.14!important}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
@@ -55,26 +53,12 @@ input:focus,textarea:focus{border-color:#38B6FF;background:rgba(56,182,255,.1);b
     <div style="position: absolute; top: 1350px; right: 4%; width: 560px; height: 440px; border-radius: 50%; background: #38B6FF; opacity: .2; filter: blur(120px); animation: driftC 26s ease-in-out infinite"></div>
     <div style="position: absolute; top: 1900px; left: 14%; width: 600px; height: 480px; border-radius: 50%; background: #52FFA5; opacity: .1; filter: blur(120px); animation: driftB 23s ease-in-out infinite"></div>
     <div style="position: absolute; bottom: -220px; right: -120px; width: 640px; height: 620px; border-radius: 50%; background: #582EFF; opacity: .4; filter: blur(130px); animation: driftA 20s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 6%; left: 22%; width: 18px; height: 18px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 11s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 11%; left: 58%; width: 10px; height: 10px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 14s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 15%; left: 88%; width: 22px; height: 22px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 17s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 24%; left: 36%; width: 8px; height: 8px; border-radius: 50%; background: #52FFA5; box-shadow: 0 0 28px 10px #52FFA588; filter: blur(1.5px); animation: orb 13s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 33%; left: 8%; width: 14px; height: 14px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 16s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 41%; left: 72%; width: 12px; height: 12px; border-radius: 50%; background: #582EFF; box-shadow: 0 0 28px 10px #582EFF88; filter: blur(1.5px); animation: orb 12s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 52%; left: 46%; width: 18px; height: 18px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 19s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 63%; left: 90%; width: 10px; height: 10px; border-radius: 50%; background: #52FFA5; box-shadow: 0 0 28px 10px #52FFA588; filter: blur(1.5px); animation: orb 15s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 72%; left: 14%; width: 16px; height: 16px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 13s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 84%; left: 62%; width: 12px; height: 12px; border-radius: 50%; background: #38B6FF; box-shadow: 0 0 28px 10px #38B6FF88; filter: blur(1.5px); animation: orb 18s ease-in-out infinite"></div>
-    <div style="position: absolute; top: 93%; left: 30%; width: 20px; height: 20px; border-radius: 50%; background: #582EFF; box-shadow: 0 0 28px 10px #582EFF88; filter: blur(1.5px); animation: orb 16s ease-in-out infinite"></div>
   </div>
 
   <header style="position: relative">
     <div style="max-width: 1240px; margin: 0 auto; padding: 16px clamp(20px, 4vw, 32px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
       <a href="index.html#top" aria-label="1daily AG Startseite" style="display: flex; align-items: center"><img src="logo.png" alt="1daily" style="height: 30px; width: auto; display: block"></a>
       <nav aria-label="Hauptnavigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 14px; font-weight: 500">
-        <a class="nav-link" href="index.html#bereiche" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid rgba(255,255,255,.35); border-radius: 999px"><span class="de">Bereiche</span><span class="en">Areas</span></a>
-        <a class="nav-link" href="index.html#unternehmen" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1px solid rgba(255,255,255,.35); border-radius: 999px"><span class="de">Unternehmen</span><span class="en">Company</span></a>
-        <a class="nav-link" href="index.html#investoren" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #38B6FF; color: #03121C">Investor Relations</a>
         <div role="group" aria-label="Sprache / Language" style="display: inline-flex; border: 1px solid rgba(255,255,255,.35); border-radius: 999px"><button type="button" class="btn-de" data-lang="de" aria-label="Deutsch" style="min-width: 48px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: #A9B4C4; font: inherit; font-family: 'JetBrains Mono', monospace; font-size: 13px; cursor: pointer">DE</button><button type="button" class="btn-en" data-lang="en" aria-label="English" style="min-width: 48px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: #A9B4C4; font: inherit; font-family: 'JetBrains Mono', monospace; font-size: 13px; cursor: pointer">EN</button></div>
       </nav>
     </div>
