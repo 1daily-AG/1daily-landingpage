@@ -21,11 +21,18 @@ input,textarea{font:inherit;font-size:16px;color:#F4F7FB;background:transparent;
 input:focus,textarea:focus{border-bottom-color:#38B6FF;box-shadow:0 1px 0 0 #38B6FF}
 .lang-de .en,.lang-en .de{display:none!important}
 .lang-de .btn-de,.lang-en .btn-en{background:#F4F7FB!important;color:#000000!important}
+.berge,.berge-dunkel{position:absolute;top:0;left:0;right:0;height:min(92vh,860px)}
+.berge{background:#000 url(berge.jpg) center top/cover no-repeat}
+.berge-dunkel{background:linear-gradient(180deg,rgba(0,0,0,.66) 0%,rgba(0,0,0,.36) 15%,rgba(0,0,0,.44) 28%,rgba(0,0,0,.78) 58%,#000 100%)}
+@media (max-width:720px){.berge{background-size:auto 56%}.berge-dunkel{background:linear-gradient(180deg,rgba(0,0,0,.66) 0%,rgba(0,0,0,.34) 9%,rgba(0,0,0,.45) 18%,#000 54%)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
 <body>
 <div id="root" class="lang-de" style="position: relative; min-height: 100vh; background: #000000; color: #F4F7FB; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.55; overflow: hidden">
+
+  <div class="berge" aria-hidden="true"></div>
+  <div class="berge-dunkel" aria-hidden="true"></div>
 
   <header style="position: relative">
     <div style="max-width: 1240px; margin: 0 auto; padding: 16px clamp(20px, 4vw, 32px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
@@ -37,7 +44,7 @@ input:focus,textarea:focus{border-bottom-color:#38B6FF;box-shadow:0 1px 0 0 #38B
   </header>
 
   <main style="position: relative">
-    <section id="top" style="max-width: 1240px; margin: 0 auto; padding: clamp(48px, 9vw, 120px) clamp(20px, 4vw, 32px) clamp(40px, 6vw, 72px); display: flex; flex-direction: column; align-items: center; gap: clamp(20px, 3vw, 32px); text-align: center">
+    <section id="top" style="max-width: 1240px; margin: 0 auto; padding: clamp(104px, 13vw, 190px) clamp(20px, 4vw, 32px) clamp(40px, 6vw, 72px); display: flex; flex-direction: column; align-items: center; gap: clamp(20px, 3vw, 32px); text-align: center">
       <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 400; font-size: clamp(48px, 8.6vw, 116px); line-height: 1; letter-spacing: -0.04em; text-wrap: balance"><span class="de">Jeden Tag 1% besser.<br><span style="color: #52FFA5">Mit System.</span></span><span class="en">1% better every day.<br><span style="color: #52FFA5">With a system.</span></span></h1>
       <p style="margin: 0; max-width: 640px; font-size: clamp(17px, 2vw, 20px); line-height: 1.6; color: #C3CCD9"><span class="de">Die 1daily AG ist eine Schweizer Aktiengesellschaft. Wir handeln ausschliesslich mit eigenem Kapital an den Finanzmärkten, beteiligen uns mit Kapital und Erfahrung an Startups und KMU und entwickeln eigene digitale Plattformen.</span><span class="en">1daily AG is a Swiss stock corporation. We trade the financial markets exclusively with our own capital, back startups and SMEs with capital and experience, and build our own digital platforms.</span></p>
     </section>
