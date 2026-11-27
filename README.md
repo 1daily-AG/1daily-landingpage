@@ -8,7 +8,7 @@ Statische Landingpage (Deutsch/Englisch) für 1daily.ai. Kein Build-Schritt, kei
 | `rechtliches.html` | Impressum und Datenschutzerklärung |
 | `logo.png` | Logo (weiss, Punkt in Minze) |
 | `fonts/` | Schriften, lokal eingebunden (keine Verbindung zu Google Fonts) |
-| `Dockerfile` | Optional: liefert die Dateien über nginx auf Port 80 aus |
+| `Dockerfile` | Optional: liefert die Dateien über nginx auf Port 4321 aus (wie die bisherige App auf dem Server) |
 
 ## Formular
 
