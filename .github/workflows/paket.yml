@@ -1,12 +1,11 @@
 # Baut die Landingpage als Docker-Paket und stellt es bereit.
-# Zweig "new"  -> ghcr.io/1daily-ag/1daily-website:new    (Testumgebung new.1daily.ai)
 # Zweig "main" -> ghcr.io/1daily-ag/1daily-website:latest (Live-Seite 1daily.ai)
-# Danach bei Hostinger die jeweilige Anwendung "Aktualisieren".
+# Danach bei Hostinger die Anwendung "1daily-website" aktualisieren.
 name: Paket bauen
 
 on:
   push:
-    branches: [new, main]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -28,4 +27,4 @@ jobs:
           context: .
           platforms: linux/amd64
           push: true
-          tags: ghcr.io/1daily-ag/1daily-website:${{ github.ref_name == 'main' && 'latest' || 'new' }}
+          tags: ghcr.io/1daily-ag/1daily-website:latest

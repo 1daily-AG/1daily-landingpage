@@ -28,4 +28,4 @@ oder mit `docker build -t 1daily-website .` ein Image bauen.
 ## Adressen
 
 - `1daily.ai` zeigt die Landingpage (Zweig `main`, Etikett `:latest`).
-- `new.1daily.ai` leitet auf `1daily.ai` um (Regel in `nginx.conf`). Soll die Adresse wieder als Testumgebung dienen, diesen `server`-Block entfernen.
+- Die frühere Testadresse `new.1daily.ai` wird nicht mehr verwendet.
