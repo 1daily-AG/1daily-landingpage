@@ -2,6 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#343434">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>1daily AG – Eigenhandel, Beteiligungen, Plattformen</title>
 <meta name="description" content="1daily AG: Schweizer Aktiengesellschaft für Eigenhandel an den Finanzmärkten, Beteiligungen an Startups und KMU sowie eigene Plattformen.">
@@ -93,6 +94,7 @@ input:focus,textarea:focus{border-bottom-color:#38B6FF;box-shadow:0 1px 0 0 #38B
       <div style="font-size: 12px; color: #93A0B2">© 2026 1daily AG. <span class="de">Alle Rechte vorbehalten.</span><span class="en">All rights reserved.</span></div>
       <div style="max-width: 520px; font-size: 12px; color: #93A0B2"><span class="de">Keine Anlageberatung. Die 1daily AG erbringt keine bewilligungspflichtigen Finanzdienstleistungen.</span><span class="en">No investment advice. 1daily AG does not provide financial services that require a licence.</span></div>
     </div>
+    <canvas id="mosaik" aria-hidden="true" style="display: block; width: 100%; height: clamp(280px, 34vw, 420px)"></canvas>
   </footer>
 </div>
 <script>
@@ -121,6 +123,43 @@ input:focus,textarea:focus{border-bottom-color:#38B6FF;box-shadow:0 1px 0 0 #38B
       .finally(function(){b.disabled=false;});
   });
   document.getElementById('neu').addEventListener('click',function(){d.hidden=true;w.hidden=false;});
+})();
+</script>
+<script>
+/* Punktmosaik in der Fusszeile: Raster aus Punkten, die im Zeichen "1" mit Punkt groesser werden */
+(function(){
+  var c=document.getElementById('mosaik');if(!c||!c.getContext)return;
+  var ctx=c.getContext('2d'),off=document.createElement('canvas'),octx=off.getContext('2d'),S=4;
+  function eins(k){
+    octx.beginPath();octx.moveTo(-9*k,-42*k);octx.lineTo(10*k,-42*k);octx.lineTo(10*k,42*k);octx.lineTo(-10*k,42*k);octx.lineTo(-10*k,-23*k);octx.lineTo(-25*k,-23*k);octx.lineTo(-25*k,-32*k);octx.closePath();
+  }
+  function draw(){
+    var r=c.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2),W=r.width,H=r.height;
+    if(!W||!H)return;
+    c.width=Math.round(W*dpr);c.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+    var g=W<600?12:15,cols=Math.ceil(W/g)+1,rows=Math.ceil(H/g)+1;
+    off.width=cols*S;off.height=rows*S;
+    var k=rows*S*.0082;
+    octx.setTransform(1,0,0,1,cols*S/2-3*k,rows*S/2);octx.lineJoin='round';
+    /* Rot-Kanal: Zeichen "1", Gruen-Kanal: Punkt; jeweils weicher Hof plus Kern */
+    octx.globalCompositeOperation='lighter';
+    octx.strokeStyle='rgba(255,0,0,.28)';octx.fillStyle='rgba(255,0,0,.72)';
+    eins(k);octx.lineWidth=S*2.2;octx.stroke();eins(k);octx.fill();
+    octx.fillStyle='rgba(0,255,0,.28)';octx.beginPath();octx.arc(31*k,-33*k,8.5*k+S*1.1,0,6.2832);octx.fill();
+    octx.fillStyle='rgba(0,255,0,.72)';octx.beginPath();octx.arc(31*k,-33*k,8.5*k,0,6.2832);octx.fill();
+    var d=octx.getImageData(0,0,cols*S,rows*S).data,ox=(W-(cols-1)*g)/2,oy=(H-(rows-1)*g)/2,n=S*S*255;
+    for(var y=0;y<rows;y++)for(var x=0;x<cols;x++){
+      var a=0,b=0;
+      for(var j=0;j<S;j++)for(var i=0;i<S;i++){var q=((y*S+j)*cols*S+x*S+i)*4;a+=d[q];b+=d[q+1];}
+      a/=n;b/=n;var v=Math.min(1,Math.max(a,b));
+      var fade=Math.min(1,(y+.5)/3,(rows-.5-y)/2.5);
+      ctx.globalAlpha=(.2+.5*v)*fade;
+      ctx.fillStyle=b>a?'#52FFA5':'#F4F7FB';
+      ctx.beginPath();ctx.arc(ox+x*g,oy+y*g,.85+v*(g*.27),0,6.2832);ctx.fill();
+    }
+  }
+  if(window.ResizeObserver)new ResizeObserver(draw).observe(c);else window.addEventListener('resize',draw);
+  draw();
 })();
 </script>
 </body>
