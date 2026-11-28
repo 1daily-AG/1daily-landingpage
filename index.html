@@ -94,7 +94,7 @@ input:focus,textarea:focus{border-bottom-color:#38B6FF;box-shadow:0 1px 0 0 #38B
       <div style="font-size: 12px; color: #93A0B2">© 2026 1daily AG. <span class="de">Alle Rechte vorbehalten.</span><span class="en">All rights reserved.</span></div>
       <div style="max-width: 520px; font-size: 12px; color: #93A0B2"><span class="de">Keine Anlageberatung. Die 1daily AG erbringt keine bewilligungspflichtigen Finanzdienstleistungen.</span><span class="en">No investment advice. 1daily AG does not provide financial services that require a licence.</span></div>
     </div>
-    <canvas id="mosaik" aria-hidden="true" style="display: block; width: 100%; height: clamp(340px, 36vw, 460px)"></canvas>
+    <canvas id="mosaik" aria-hidden="true" style="display: block; width: 100%; height: clamp(340px, 36vw, 460px); background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.035) 60%, rgba(255,255,255,.07) 100%)"></canvas>
   </footer>
 </div>
 <script>
@@ -140,7 +140,7 @@ input:focus,textarea:focus{border-bottom-color:#38B6FF;box-shadow:0 1px 0 0 #38B
     var g=W<600?9:11,cols=Math.ceil(W/g)+1,rows=Math.ceil(H/g)+1;
     off.width=cols*S;off.height=rows*S;
     var k=rows*S*.0082;
-    octx.setTransform(1,0,0,1,cols*S/2-3*k,rows*S/2);octx.lineJoin='round';
+    octx.setTransform(1,0,0,1,cols*S/2-3*k,rows*S*.54);octx.lineJoin='round';
     /* Rot-Kanal: Zeichen "1", Gruen-Kanal: Punkt; jeweils weicher Hof plus Kern */
     octx.globalCompositeOperation='lighter';
     octx.strokeStyle='rgba(255,0,0,.42)';octx.fillStyle='rgba(255,0,0,.58)';
@@ -152,8 +152,8 @@ input:focus,textarea:focus{border-bottom-color:#38B6FF;box-shadow:0 1px 0 0 #38B
       var a=0,b=0;
       for(var j=0;j<S;j++)for(var i=0;i<S;i++){var q=((y*S+j)*cols*S+x*S+i)*4;a+=d[q];b+=d[q+1];}
       a/=n;b/=n;var v=Math.min(1,Math.max(a,b));
-      var fade=Math.min(1,(y+.5)/4);
-      ctx.globalAlpha=(.42+.4*v)*fade;
+      var fade=Math.min(1,Math.pow((y+.5)/(rows*.7),1.5));
+      ctx.globalAlpha=Math.min(1,(.08+.42*fade)*(1-v)+v*(.5+.4*fade));
       ctx.fillStyle=b>a?'#52FFA5':'#F4F7FB';
       ctx.beginPath();ctx.arc(ox+x*g,oy+y*g,1+v*(g*.29),0,6.2832);ctx.fill();
     }
