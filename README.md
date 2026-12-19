@@ -8,6 +8,7 @@ Statische Landingpage (Deutsch/Englisch) für 1daily.ai. Kein Build-Schritt, kei
 | `rechtliches.html` | Impressum und Datenschutzerklärung |
 | `logo.png` | Logo (weiss, Punkt in Minze) |
 | `berge.jpg` | Hintergrundbild: Eiger, Mönch und Jungfrau, Originalfoto in Schwarzweiss umgewandelt und zugeschnitten (Fassung «v2», von Ivan Schmid als final gewählt). Von Ivan Schmid bereitgestellt, Nutzungsrecht von ihm bestätigt (28.11.2026) |
+| `musik.mp3` | Hintergrundmusik: «It's a new day» von folk_acoustic_music, Pixabay Content License (https://pixabay.com/music/acoustic-group-itx27s-a-new-day-189302/). Startet bei der ersten Berührung der Seite, Knopf oben rechts schaltet ein und aus |
 | `fonts/` | Schriften, lokal eingebunden (keine Verbindung zu Google Fonts) |
 | `Dockerfile` | Optional: liefert die Dateien über nginx auf Port 4321 aus (wie die bisherige App auf dem Server) |
 

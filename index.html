@@ -26,6 +26,10 @@ input:focus,textarea:focus{border-bottom-color:#38B6FF;box-shadow:0 1px 0 0 #38B
 .berge{background:#000 url(berge.jpg?v=5) center top/cover no-repeat}
 .berge-dunkel{background:linear-gradient(180deg,rgba(0,0,0,.66) 0%,rgba(0,0,0,.36) 15%,rgba(0,0,0,.44) 28%,rgba(0,0,0,.78) 58%,#000 100%)}
 @media (max-width:720px){.berge{background-size:auto 56%}.berge-dunkel{background:linear-gradient(180deg,rgba(0,0,0,.66) 0%,rgba(0,0,0,.34) 9%,rgba(0,0,0,.45) 18%,#000 54%)}}
+.ton{width:44px;height:44px;padding:0;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:transparent;color:#A9B4C4;cursor:pointer;transition:color .15s,border-color .15s}
+.ton:hover{color:#F4F7FB}
+.ton.an{color:#52FFA5;border-color:rgba(82,255,165,.6)}
+.ton .welle{display:none}.ton.an .welle{display:inline}.ton.an .kreuz{display:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
@@ -40,6 +44,7 @@ input:focus,textarea:focus{border-bottom-color:#38B6FF;box-shadow:0 1px 0 0 #38B
       <a href="./" aria-label="1daily AG Startseite" style="display: flex; align-items: center"><img src="logo.png" alt="1daily" style="height: 30px; width: auto; display: block"></a>
       <nav aria-label="Hauptnavigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 14px; font-weight: 500">
         <div role="group" aria-label="Sprache / Language" style="display: inline-flex; border: 1px solid rgba(255,255,255,.35); border-radius: 999px"><button type="button" class="btn-de" data-lang="de" aria-label="Deutsch" style="min-width: 48px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: #A9B4C4; font: inherit; font-family: 'JetBrains Mono', monospace; font-size: 13px; cursor: pointer">DE</button><button type="button" class="btn-en" data-lang="en" aria-label="English" style="min-width: 48px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: #A9B4C4; font: inherit; font-family: 'JetBrains Mono', monospace; font-size: 13px; cursor: pointer">EN</button></div>
+        <button type="button" id="ton" class="ton" aria-pressed="false" aria-label="Musik einschalten" title="Musik"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><g class="welle"><path d="M15.5 9.2a4 4 0 0 1 0 5.6"/><path d="M18.2 6.5a8 8 0 0 1 0 11"/></g><g class="kreuz"><path d="M16 9.5l5 5"/><path d="M21 9.5l-5 5"/></g></svg></button>
       </nav>
     </div>
   </header>
@@ -123,6 +128,39 @@ input:focus,textarea:focus{border-bottom-color:#38B6FF;box-shadow:0 1px 0 0 #38B
       .finally(function(){b.disabled=false;});
   });
   document.getElementById('neu').addEventListener('click',function(){d.hidden=true;w.hidden=false;});
+})();
+</script>
+<audio id="musik" src="musik.mp3" loop preload="none"></audio>
+<script>
+/* Hintergrundmusik: startet bei der ersten Beruehrung der Seite (Browser erlauben keinen Ton ohne Interaktion), Knopf oben schaltet ein und aus */
+(function(){
+  var a=document.getElementById('musik'),b=document.getElementById('ton'),root=document.getElementById('root');
+  if(!a||!b||!a.play)return;
+  a.volume=.35;
+  var aus=false;try{aus=localStorage.getItem('ton')==='aus';}catch(e){}
+  function zeigen(){
+    var an=!a.paused,en=root.className==='lang-en';
+    b.classList.toggle('an',an);b.setAttribute('aria-pressed',an?'true':'false');
+    b.setAttribute('aria-label',an?(en?'Turn music off':'Musik ausschalten'):(en?'Turn music on':'Musik einschalten'));
+    b.title=en?'Music':'Musik';
+  }
+  function start(){var p=a.play();if(p&&p.catch)p.catch(function(){});}
+  function merken(v){try{localStorage.setItem('ton',v);}catch(e){}}
+  a.addEventListener('play',zeigen);a.addEventListener('pause',zeigen);
+  b.addEventListener('click',function(){
+    if(a.paused){merken('an');start();}else{merken('aus');a.pause();}
+  });
+  function erste(e){
+    document.removeEventListener('pointerdown',erste,true);document.removeEventListener('keydown',erste,true);
+    if(b.contains(e.target))return;
+    if(a.paused)start();
+  }
+  if(!aus){
+    start();
+    document.addEventListener('pointerdown',erste,true);document.addEventListener('keydown',erste,true);
+  }
+  document.querySelectorAll('[data-lang]').forEach(function(x){x.addEventListener('click',function(){setTimeout(zeigen,0);});});
+  zeigen();
 })();
 </script>
 <script>
